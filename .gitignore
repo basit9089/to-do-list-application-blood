@@ -1,0 +1,8 @@
+site/
+build/
+node_modules/
+dist/
+.blood/
+*.exe
+*.wasm
+__pycache__/

@@ -1,0 +1,13 @@
+namespace to_do_list_application_blood
+
+pub fn project_name() -> str {
+    "To-Do List Application"
+}
+
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+    std.sys.Stdio.write_out(project_name())?
+}
+
+test "project name" {
+    assert project_name() == "To-Do List Application"
+}

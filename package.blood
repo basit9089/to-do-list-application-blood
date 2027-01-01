@@ -1,0 +1,5 @@
+Package {
+    name: "to_do_list_application_blood"
+    version: "0.1.0"
+    entry: "to_do_list_application_blood.main"
+}
